@@ -1,0 +1,8 @@
+#include<stdio.h>
+int main(){
+	printf("25331A05H2\n");
+	int a[10]={1,2,3,4,5},sum=0;
+	for(int i=0;i<10;i++){
+	sum=sum+a[i];}
+	printf("the sum of elements in array is %d",sum);
+	return 0;}
